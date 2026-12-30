@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Neo Clouds investor deck — marketplace for unused GPUs and TPUs.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0c1016">
+<link rel="canonical" href="https://neocloudsmarketplace.com/investors.html">
+<link rel="stylesheet" href="/site.css">
+<title>Investor deck — Neo Clouds</title>
+<style>
+  .deck { max-width: 920px; margin: 0 auto; padding: 48px 24px 24px; }
+  .deck h1 {
+    font-family: var(--display);
+    font-weight: 400;
+    font-size: clamp(2.4rem, 5vw, 3.6rem);
+    color: #fff;
+    letter-spacing: -0.02em;
+    line-height: 1.05;
+    margin: 10px 0 14px;
+  }
+  .deck h1 em { color: var(--gold); font-style: italic; }
+  .kicker { color: var(--gold); font-size: 0.75rem; letter-spacing: .08em; text-transform: uppercase; font-weight: 600; }
+  .deck section { padding: 28px 0; border-top: 1px solid var(--border); }
+  .deck h2 {
+    font-family: var(--display);
+    font-weight: 400;
+    color: #fff;
+    font-size: clamp(1.6rem, 3vw, 2.1rem);
+    margin-bottom: 12px;
+  }
+  .deck p, .deck li { max-width: 68ch; }
+  .deck p { margin-bottom: 12px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 16px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px 18px; }
+  .card h3 { color: #fff; font-size: 0.95rem; margin-bottom: 6px; }
+  .card p { color: var(--muted); font-size: 0.9rem; margin: 0; }
+  table { width: 100%; border-collapse: collapse; margin-top: 14px; font-size: 0.9rem; }
+  th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { color: var(--muted); font-size: 0.72rem; letter-spacing: .05em; text-transform: uppercase; }
+  .ask { display: inline-flex; gap: 10px; align-items: baseline; border: 1px solid var(--gold-dim); border-radius: 999px; padding: 8px 16px; margin: 8px 0 18px; }
+  .ask strong { color: var(--gold); font-size: 1.2rem; }
+  .note { color: var(--muted); font-size: 0.88rem; }
+  @media (max-width: 720px) { .grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<nav class="site-nav">
+  <a class="logo" href="/"><span class="mark"></span>Neo Clouds</a>
+  <div class="nav-links">
+    <a href="#product">Product</a>
+    <a href="#stage">Stage</a>
+    <a href="#ask">Ask</a>
+    <a href="/contact.html?intent=investor">Contact</a>
+  </div>
+</nav>
+
+<header class="deck">
+  <div class="kicker">Investor deck · December 30, 2026</div>
+  <h1>Marketplace for unused <em>GPUs and TPUs</em></h1>
+  <p class="lede">Providers list a machine. Buyers reserve a window. Access opens only while the agent on that host is online.</p>
+  <div class="ask"><strong>$500,000</strong> <span class="note">Y Combinator standard deal</span></div>
+  <div class="cta-row">
+    <a class="btn btn-gold" href="/marketplace">Open the marketplace</a>
+    <a class="btn btn-outline" href="/contact.html?intent=investor">Contact</a>
+  </div>
+</header>
+
+<main class="deck">
+  <section id="product">
+    <div class="kicker">01 — Product</div>
+    <h2>List a machine. Reserve a window. Open the host.</h2>
+    <div class="grid">
+      <div class="card"><h3>Provider</h3><p>Register a node, run neo-agent, and publish a listing from the console.</p></div>
+      <div class="card"><h3>Buyer</h3><p>Compare chips, memory, fabric, region, and listed price, then reserve hours.</p></div>
+      <div class="card"><h3>Live only while online</h3><p>A listing stays reservable only while the attested agent on that host is heartbeating.</p></div>
+      <div class="card"><h3>Access for that reservation</h3><p>The agent creates a host user and key for the hold, and removes the user when the window ends.</p></div>
+    </div>
+    <p class="note" style="margin-top:14px">Example machines stay in the catalog so the listing shape is visible. They do not open a host. Model preview returns a fixed sentence and does not run a GPU or TPU.</p>
+  </section>
+
+  <section>
+    <div class="kicker">02 — Problem</div>
+    <h2>Capacity sits idle while buyers chase quotes.</h2>
+    <p>AI teams need accelerators. Independent providers, labs, and colos hold GPUs and TPUs that never reach a shared catalog. A buyer cannot see which machine is actually online, and a provider has no simple way to list one.</p>
+  </section>
+
+  <section>
+    <div class="kicker">03 — How a reservation moves</div>
+    <h2>Requested, access ready, completed, or ended.</h2>
+    <ol>
+      <li>The provider attests the host with a challenge tied to the hardware fingerprint.</li>
+      <li>The buyer reserves a window. The hold stays requested until the agent acknowledges it.</li>
+      <li>The agent creates a user for that reservation. The host and key appear under My reservations.</li>
+      <li>The user is removed when the window ends, the buyer cancels, or the heartbeat goes stale.</li>
+    </ol>
+  </section>
+
+  <section id="stage">
+    <div class="kicker">04 — Stage</div>
+    <h2>The site is live. Supply and revenue are still zero.</h2>
+    <table>
+      <thead><tr><th>Measure</th><th>December 30, 2026</th></tr></thead>
+      <tbody>
+        <tr><td>Product</td><td>Live at neocloudsmarketplace.com</td></tr>
+        <tr><td>Public catalog</td><td>3 example machines, 0 live machines</td></tr>
+        <tr><td>Accounts</td><td>0</td></tr>
+        <tr><td>Live nodes</td><td>0</td></tr>
+        <tr><td>Payments</td><td>Off</td></tr>
+        <tr><td>Revenue</td><td>$0</td></tr>
+      </tbody>
+    </table>
+    <p class="note" style="margin-top:12px">Next: a connect card with the host, user, window, and SSH command, then one provider host that stays online.</p>
+  </section>
+
+  <section>
+    <div class="kicker">05 — Market and money</div>
+    <h2>Independent accelerator capacity, billed later.</h2>
+    <p>The market is unused GPUs and TPUs outside a hyperscaler’s own fleet. Neo Clouds has not measured its share of that market.</p>
+    <p>The intended model is a take rate on reserved hours, once billing is on. Payments are off today. The take rate is not set.</p>
+  </section>
+
+  <section>
+    <div class="kicker">06 — Competition</div>
+    <h2>Independent supply, listed only while the host is online.</h2>
+    <table>
+      <thead><tr><th>Player</th><th>What they sell</th><th>Neo Clouds</th></tr></thead>
+      <tbody>
+        <tr><td>Hyperscalers</td><td>Their own capacity</td><td>Machines listed by independent providers</td></tr>
+        <tr><td>GPU clouds</td><td>Fleets they operate</td><td>One catalog across providers</td></tr>
+        <tr><td>Rental marketplaces</td><td>Third-party machines</td><td>A live listing requires an attested agent, and access is a user for that reservation</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="ask">
+    <div class="kicker">07 — The ask</div>
+    <h2>$500,000 on the Y Combinator standard deal.</h2>
+    <p>$125,000 on a post-money SAFE for 7%, and $375,000 on an uncapped MFN SAFE.</p>
+    <ul>
+      <li>Founders work on the company full time</li>
+      <li>Bring the first provider hosts online</li>
+      <li>Finish the buyer connect step</li>
+      <li>Turn billing on after a live reservation has completed</li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="kicker">08 — Risks</div>
+    <h2>The open risks are supply, the first live reservation, and billing.</h2>
+    <ul>
+      <li>No provider host is online yet. The catalog shows example machines until one is.</li>
+      <li>The proof is one buyer completing a reservation on a live machine.</li>
+      <li>Payments are not built. Billing comes after access works.</li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="kicker">09 — Team</div>
+    <h2>Founders</h2>
+    <p class="note">[Founder name, role, and one specific achievement.]</p>
+  </section>
+
+  <section>
+    <div class="kicker">Contact</div>
+    <h2>Write through the investor form.</h2>
+    <p><a href="https://neocloudsmarketplace.com">neocloudsmarketplace.com</a></p>
+    <div class="cta-row">
+      <a class="btn btn-gold" href="/contact.html?intent=investor">Investor contact</a>
+      <a class="btn btn-outline" href="/console.html">Provider console</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>Neo Clouds · Investor deck · Not an offer to sell securities</p>
+  <p>
+    <a href="/">Home</a>
+    <a href="/marketplace">Marketplace</a>
+    <a href="/contact.html?intent=investor">Contact</a>
+  </p>
+</footer>
+</body>
+</html>

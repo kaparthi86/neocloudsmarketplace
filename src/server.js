@@ -435,6 +435,9 @@ export function createMarketplaceServer() {
     if (pathname === '/contact.html') {
       return serveStatic(res, join(PUBLIC_DIR, 'contact.html'), 'text/html; charset=utf-8');
     }
+    if (pathname === '/investors.html' || pathname === '/investors') {
+      return serveStatic(res, join(PUBLIC_DIR, 'investors.html'), 'text/html; charset=utf-8');
+    }
     if (pathname === '/console.html' || pathname === '/console') {
       return serveStatic(res, join(PUBLIC_DIR, 'console.html'), 'text/html; charset=utf-8');
     }
