@@ -5,7 +5,8 @@ Open GPU and TPU marketplace — **separate from [Student AI Hub](https://github
 **Live site:** [neocloudsmarketplace.com](https://neocloudsmarketplace.com)  
 **Launch guide:** [LAUNCH.md](./LAUNCH.md)  
 **System design:** [SYSTEM_DESIGN.md](./SYSTEM_DESIGN.md)  
-**Product boundary:** [PRODUCT.md](./PRODUCT.md)
+**Product boundary:** [PRODUCT.md](./PRODUCT.md)  
+**Investor deck:** [INVESTOR-PITCH.md](./INVESTOR-PITCH.md) · [/investors.html](./public/investors.html)
 
 Providers list **GPUs and TPUs**. Customers browse by accelerator type, model, region, and price, and reserve hours on a machine whose agent is online.
 
